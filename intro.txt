@@ -1,0 +1,2 @@
+Este es un archivo de texto para iniciar el repositorio.
+Servirá para hacer los primeros commits, cambios y pull requests.
